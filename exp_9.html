@@ -1,0 +1,114 @@
+<html>
+    <head>
+        <title> responsive Product Grid</title>
+         <style>
+            body{
+                font-family: Arial,sans-serif;
+                margin:0;
+                background:lightgrey;
+                padding:20px;
+            }
+            .container{
+                display:grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap:40px;
+                
+                margin-bottom: 0 auto;
+                background: lightgrey;
+               
+                padding:20px;
+            }
+
+            h1{
+                align:center;
+                margin-bottom: 20px;
+                font-weight: bold;
+            }
+            .card h3{
+                font-size:18px;
+                margin:8px 0;
+
+            }
+            
+                
+                
+        
+            .card{
+                background:white;
+                border:1px solid #ccc;
+                border-radius:10px;
+                box-shadow:0 4px 6px rgba(0,0,0,0.1);
+                padding:20px;
+                text-align: center; 
+            }
+            .card img {
+                width:48px;
+                height:48px;
+                object-fit: cover;
+                border-radius:6px;
+                margin-bottom:10px;
+            }
+            .card p{
+                font-size:14px;
+                color:black;
+                margin:10px 0:
+            }
+            .card h3{
+                font-size:1rem;
+                margin-bottom: 10px;
+            }
+            .price{
+                font-weight: bold;
+                color:darkblue;
+            }
+            @media(min-width:1024px){
+                .grid{
+                    grid-template-columns:repeat(4, 1fr) ;
+                }
+            }
+            @media(max-width:1024px){
+                .grid{
+                    grid-template-coloumns:repeat(2,1fr);
+                }
+            }
+            @media(max-width:600px){
+                .grid{
+                    grid-template-coloumns:1fr;
+                }
+            }
+
+         </style>
+        <body>
+            
+            <h1 align="center">Responsive Product Grid</h1>
+            
+             <div class="container">
+                <div class="card">
+                 <img src="C:\Users\janha\OneDrive\Pictures\134355127116862395.jpg" alt="product 1"/>
+                 <h3>Product 1</h3>
+                 <p> High quality item with great features.</p>
+                 <p class="price">Rs-499/-</p>
+                </div>
+                <div class="card">
+                    <img src="C:\Users\janha\OneDrive\Pictures\134355127116862395.jpg" alt="product 2"/>
+                    <h3>Product 2</h3>
+                    <p> Durable and stylish for daily use.</p>
+                    <p class="price">Rs-799/-</p>
+                </div>
+                <div class="card">
+                    <img src="C:\Users\janha\OneDrive\Pictures\134355127116862395.jpg" alt="product 3">
+                    <h3>Product 3</h3>
+                    <p>Ligthweigth and comfortable</p>
+                    <p class="price">Rs-1,299/-</p>
+                </div>
+                <div class="card">
+                    <img src="C:\Users\janha\OneDrive\Pictures\134355127116862395.jpg" alt="product 4">
+                    <h3>Product 4</h3>
+                    <p>Trendy design with premium quality</p>
+                    <p class="price">Rs-999/-</p>
+                </div>
+
+             </div>
+            
+        </body>
+</html>
